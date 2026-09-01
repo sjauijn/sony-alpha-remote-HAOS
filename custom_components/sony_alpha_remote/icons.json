@@ -1,0 +1,32 @@
+{
+  "entity": {
+    "button": {
+      "shutter": { "default": "mdi:camera-image" },
+      "af_on": { "default": "mdi:focus-auto" },
+      "record": { "default": "mdi:radiobox-marked" },
+      "c1": { "default": "mdi:dots-horizontal-circle" },
+      "zoom_in": { "default": "mdi:magnify-plus" },
+      "zoom_out": { "default": "mdi:magnify-minus" },
+      "focus_near": { "default": "mdi:image-filter-center-focus-strong" },
+      "focus_far": { "default": "mdi:image-filter-center-focus" },
+      "self_timer_shutter": { "default": "mdi:timer-play" },
+      "self_timer_cancel": { "default": "mdi:timer-cancel" }
+    },
+    "number": {
+      "self_timer_seconds": { "default": "mdi:timer-settings" }
+    },
+    "sensor": {
+      "self_timer_remaining": { "default": "mdi:timer-star" }
+    },
+    "binary_sensor": {
+      "recording": { "default": "mdi:record-rec" },
+      "remote_enabled": {
+        "default": "mdi:remote",
+        "state": {
+          "on": "mdi:remote",
+          "off": "mdi:remote-off"
+        }
+      }
+    }
+  }
+}
